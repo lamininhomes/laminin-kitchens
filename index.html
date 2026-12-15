@@ -40,9 +40,24 @@ h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.6vw,64px);lin
 h1 em{font-style:italic;color:var(--sage)}
 .lede{font-size:19px;color:var(--muted);max-width:520px;margin-bottom:32px}
 .cta-row{display:flex;gap:14px;flex-wrap:wrap}
-.hero-art{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;aspect-ratio:1/1}
-.hero-art svg{width:100%;height:100%}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art{max-width:420px}}
+
+.hero-photo{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-photo figcaption{font-size:14px;color:var(--muted);padding:12px 16px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+.latest{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:stretch}
+.latest .main{grid-row:span 2;max-height:760px}
+.latest img{display:block;width:100%;height:100%;object-fit:cover;border-radius:16px}
+.latest .pair{display:grid;grid-template-columns:1fr;gap:20px;max-height:520px;overflow:hidden;border-radius:16px}
+.latest-text{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.latest-text h3{font-family:var(--serif);font-weight:600;font-size:24px;margin-bottom:8px}
+.latest-text p{color:var(--muted);font-size:16px}
+.tag{display:inline-block;background:var(--sage);color:#fff;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+@media(max-width:860px){.latest{grid-template-columns:1fr}.latest .main{grid-row:auto}}
+.gallery{columns:3 280px;column-gap:16px}
+.gallery figure{break-inside:avoid;margin:0 0 16px;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.gallery img{display:block;width:100%;height:auto}
+.gallery figcaption{font-size:14px;color:var(--muted);padding:10px 14px}
 
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
 .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px;font-size:15px;color:var(--muted)}
@@ -104,6 +119,7 @@ footer a{color:var(--ink)}
   <div class="wrap">
     <a class="brand" href="#">Laminin <span>Kitchens</span></a>
     <nav>
+      <a href="#work">Our work</a>
       <a href="#services">Services</a>
       <a href="#process">How it works</a>
       <a href="#areas">Areas</a>
@@ -125,24 +141,7 @@ footer a{color:var(--ink)}
         <a class="btn ghost" href="tel:+447500565858">Call 07500 565858</a>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 400 400" fill="none" stroke="#1f2421" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="40" y="60" width="320" height="70" rx="4" fill="#efe6d6"/>
-        <line x1="120" y1="60" x2="120" y2="130"/><line x1="200" y1="60" x2="200" y2="130"/><line x1="280" y1="60" x2="280" y2="130"/>
-        <line x1="104" y1="118" x2="112" y2="118"/><line x1="128" y1="118" x2="136" y2="118"/><line x1="264" y1="118" x2="272" y2="118"/><line x1="288" y1="118" x2="296" y2="118"/>
-        <path d="M200 140 L200 175 M185 160 L215 160" stroke="#8a5f32"/>
-        <rect x="30" y="215" width="340" height="16" rx="3" fill="#b9874f" stroke="#8a5f32"/>
-        <rect x="40" y="231" width="320" height="120" rx="4" fill="#fffdf8"/>
-        <line x1="120" y1="231" x2="120" y2="351"/><line x1="200" y1="231" x2="200" y2="351"/><line x1="280" y1="231" x2="280" y2="351"/>
-        <rect x="210" y="243" width="60" height="96" rx="3" fill="#e9eee9" stroke="#4f6b5a"/>
-        <circle cx="226" cy="258" r="4" stroke="#4f6b5a"/><circle cx="242" cy="258" r="4" stroke="#4f6b5a"/>
-        <line x1="104" y1="250" x2="112" y2="250"/><line x1="128" y1="250" x2="136" y2="250"/><line x1="288" y1="250" x2="296" y2="250"/>
-        <line x1="40" y1="290" x2="120" y2="290"/><line x1="76" y1="270" x2="84" y2="270"/><line x1="76" y1="310" x2="84" y2="310"/>
-        <path d="M290 215 C290 190 310 185 318 200" /><line x1="318" y1="200" x2="318" y2="210"/>
-        <rect x="56" y="195" width="34" height="20" rx="3" fill="#efe6d6"/>
-        <line x1="20" y1="351" x2="380" y2="351"/>
-      </svg>
-    </div>
+    <figure class="hero-photo"><img src="navy-hero.jpg" alt="Navy shaker kitchen with oak worktops, an oak-topped island and white metro tiles, fitted by Laminin Kitchens" width="1600" height="1200"><figcaption>Navy shaker kitchen with oak island, fitted by us</figcaption></figure>
   </div>
 </section>
 
@@ -154,6 +153,37 @@ footer a{color:var(--ink)}
     <span>Part of <b>Laminin Homes Ltd</b></span>
   </div>
 </div>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Our latest kitchen</h2>
+    <p class="intro">Just finished: a bright L-shaped kitchen with handleless white units, oak worktops and a pale green glass splashback.</p>
+    <div class="latest">
+      <img class="main" src="green-2.jpg" alt="White handleless L-shaped kitchen with oak worktops, green glass splashback and herringbone floor" loading="lazy" width="900" height="1200">
+      <div class="latest-text"><span class="tag">Latest project</span><h3>White and green L-shape</h3><p>Handleless white units, oak worktops, a green glass splashback and under-cabinet lighting, with the washing machine and oven built in. Fitted, plumbed and finished by our own team.</p></div>
+      <div class="pair">
+        <img src="green-hero.jpg" alt="White and green kitchen seen from the doorway" loading="lazy" width="1200" height="1600">
+      </div>
+    </div>
+
+    <h2 style="margin-top:96px">More kitchens we've fitted</h2>
+    <p class="intro">Every photo here is a real job by our team. No stock images.</p>
+    <div class="gallery">
+      <figure><img src="navy-5.jpg" alt="Navy shaker kitchen with oak-topped island and black chimney hood" loading="lazy"><figcaption>Navy shaker with oak island</figcaption></figure>
+      <figure><img src="grey-1.jpg" alt="Grey kitchen with mixed-tone brick tiles and a stainless chimney hood" loading="lazy"><figcaption>Grey handleless with brick-tile splashback</figcaption></figure>
+      <figure><img src="cream-shaker.jpg" alt="Cream shaker kitchen with hexagon tiles, range cooker and oak worktop" loading="lazy"><figcaption>Cream shaker with range cooker</figcaption></figure>
+      <figure><img src="navy-hob.jpg" alt="Black gas hob set into an oak worktop above navy units" loading="lazy"><figcaption>Gas hob fitted and connected</figcaption></figure>
+      <figure><img src="black-red.jpg" alt="Black gloss kitchen with red tiled splashback and oak worktops" loading="lazy"><figcaption>Black gloss with red splashback</figcaption></figure>
+      <figure><img src="navy-4.jpg" alt="Navy kitchen island in front of bifold doors" loading="lazy"><figcaption>Island in front of the bifolds</figcaption></figure>
+      <figure><img src="quartz-drainer.jpg" alt="Undermount sink with drainer grooves cut into a white quartz worktop" loading="lazy"><figcaption>Drainer grooves cut into quartz</figcaption></figure>
+      <figure><img src="grey-2.jpg" alt="Grey wall units and white quartz worktops in a corner" loading="lazy"><figcaption>Grey units, white quartz tops</figcaption></figure>
+      <figure><img src="white-galley.jpg" alt="White galley kitchen leading to French doors" loading="lazy"><figcaption>White galley kitchen</figcaption></figure>
+      <figure><img src="navy-3.jpg" alt="Navy kitchen corner with white metro tiles and oak shelving" loading="lazy"><figcaption>Navy with open oak shelving</figcaption></figure>
+      <figure><img src="black-gloss.jpg" alt="Dark grey kitchen with induction hob and metro tiles" loading="lazy"><figcaption>Dark worktops and metro tiles</figcaption></figure>
+      <figure><img src="grey-3.jpg" alt="Grey kitchen run with built-in oven and wood-effect floor" loading="lazy"><figcaption>Grey kitchen, finished and cleaned</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
