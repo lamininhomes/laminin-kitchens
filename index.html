@@ -11,8 +11,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
 <style>
 :root{
-  --ink:#1f2421; --muted:#5b625d; --paper:#f6f2ea; --card:#fffdf8;
-  --oak:#b9874f; --oak-dark:#8a5f32; --sage:#4f6b5a; --line:#e3dccd;
+  --ink:#14213d; --muted:#4a5a78; --paper:#f5f9ff; --card:#ffffff;
+  --oak:#8ec1ff; --oak-dark:#1f4fbf; --sage:#2453c8; --line:#d6e2f5;
   --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -20,14 +20,14 @@ html{scroll-behavior:smooth}
 body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header.top{position:sticky;top:0;z-index:10;background:rgba(246,242,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(245,249,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{font-family:var(--serif);font-weight:600;font-size:22px;text-decoration:none;letter-spacing:-.01em}
 .brand span{color:var(--oak-dark)}
 nav a{text-decoration:none;margin-left:28px;font-size:15px;color:var(--muted)}
 nav a:hover{color:var(--ink)}
-.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer}
-.btn:hover{background:var(--sage)}
+.btn{display:inline-block;background:var(--sage);color:var(--paper);text-decoration:none;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;border:0;cursor:pointer}
+.btn:hover{background:var(--ink)}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--paper)}
 nav .btn{margin-left:28px;padding:10px 18px;color:var(--paper)}
@@ -59,7 +59,7 @@ h1 em{font-style:italic;color:var(--sage)}
 .gallery img{display:block;width:100%;height:auto}
 .gallery figcaption{font-size:14px;color:var(--muted);padding:10px 14px}
 
-.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#e6f0ff}
 .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px;font-size:15px;color:var(--muted)}
 .strip b{color:var(--ink);font-weight:600}
 
@@ -68,7 +68,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,42px);let
 .intro{color:var(--muted);max-width:620px;margin-bottom:48px;font-size:18px}
 
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.svc{background:var(--card);border-top:4px solid var(--sage);border:1px solid var(--line);border-radius:16px;padding:30px}
 .svc .num{font-family:var(--serif);color:var(--oak);font-size:15px;margin-bottom:14px}
 .svc h3{font-family:var(--serif);font-weight:600;font-size:22px;margin-bottom:10px}
 .svc p{color:var(--muted);font-size:16px}
@@ -77,11 +77,11 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,42px);let
 
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 @media(max-width:860px){.split{grid-template-columns:1fr;gap:32px}}
-.dark{background:var(--ink);color:var(--paper)}
-.dark .intro,.dark p{color:#c9c4b8}
+.dark{background:#14213d;color:var(--paper)}
+.dark .intro,.dark p{color:#c3d4f2}
 .steps{list-style:none;counter-reset:s}
-.steps li{counter-increment:s;padding:22px 0 22px 64px;position:relative;border-top:1px solid #3a403c}
-.steps li:last-child{border-bottom:1px solid #3a403c}
+.steps li{counter-increment:s;padding:22px 0 22px 64px;position:relative;border-top:1px solid #2c3e66}
+.steps li:last-child{border-bottom:1px solid #2c3e66}
 .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:22px;font-family:var(--serif);color:var(--oak);font-size:22px}
 .steps h3{font-family:var(--serif);font-weight:600;font-size:21px;margin-bottom:4px;color:var(--paper)}
 
